@@ -75,6 +75,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/Anuj-m02/Leetcode_Solutions/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1024-video-stitching](https://github.com/Anuj-m02/Leetcode_Solutions/tree/master/1024-video-stitching) |
 | [1043-partition-array-for-maximum-sum](https://github.com/Anuj-m02/Leetcode_Solutions/tree/master/1043-partition-array-for-maximum-sum) |
+| [1049-last-stone-weight-ii](https://github.com/Anuj-m02/Leetcode_Solutions/tree/master/1049-last-stone-weight-ii) |
 | [1109-corporate-flight-bookings](https://github.com/Anuj-m02/Leetcode_Solutions/tree/master/1109-corporate-flight-bookings) |
 | [1124-longest-well-performing-interval](https://github.com/Anuj-m02/Leetcode_Solutions/tree/master/1124-longest-well-performing-interval) |
 | [1130-minimum-cost-tree-from-leaf-values](https://github.com/Anuj-m02/Leetcode_Solutions/tree/master/1130-minimum-cost-tree-from-leaf-values) |
@@ -1021,6 +1022,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1012-numbers-with-repeated-digits](https://github.com/Anuj-m02/Leetcode_Solutions/tree/master/1012-numbers-with-repeated-digits) |
 | [1024-video-stitching](https://github.com/Anuj-m02/Leetcode_Solutions/tree/master/1024-video-stitching) |
 | [1043-partition-array-for-maximum-sum](https://github.com/Anuj-m02/Leetcode_Solutions/tree/master/1043-partition-array-for-maximum-sum) |
+| [1049-last-stone-weight-ii](https://github.com/Anuj-m02/Leetcode_Solutions/tree/master/1049-last-stone-weight-ii) |
 | [1130-minimum-cost-tree-from-leaf-values](https://github.com/Anuj-m02/Leetcode_Solutions/tree/master/1130-minimum-cost-tree-from-leaf-values) |
 | [1137-n-th-tribonacci-number](https://github.com/Anuj-m02/Leetcode_Solutions/tree/master/1137-n-th-tribonacci-number) |
 | [1139-largest-1-bordered-square](https://github.com/Anuj-m02/Leetcode_Solutions/tree/master/1139-largest-1-bordered-square) |
@@ -1677,6 +1679,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0518-coin-change-ii](https://github.com/Anuj-m02/Leetcode_Solutions/tree/master/0518-coin-change-ii) |
 | [0879-profitable-schemes](https://github.com/Anuj-m02/Leetcode_Solutions/tree/master/0879-profitable-schemes) |
 | [0956-tallest-billboard](https://github.com/Anuj-m02/Leetcode_Solutions/tree/master/0956-tallest-billboard) |
+| [1049-last-stone-weight-ii](https://github.com/Anuj-m02/Leetcode_Solutions/tree/master/1049-last-stone-weight-ii) |
 | [1774-closest-dessert-cost](https://github.com/Anuj-m02/Leetcode_Solutions/tree/master/1774-closest-dessert-cost) |
 | [3082-find-the-sum-of-the-power-of-all-subsequences](https://github.com/Anuj-m02/Leetcode_Solutions/tree/master/3082-find-the-sum-of-the-power-of-all-subsequences) |
 ## 0-1 Knapsack
@@ -1686,6 +1689,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0494-target-sum](https://github.com/Anuj-m02/Leetcode_Solutions/tree/master/0494-target-sum) |
 | [0879-profitable-schemes](https://github.com/Anuj-m02/Leetcode_Solutions/tree/master/0879-profitable-schemes) |
 | [0956-tallest-billboard](https://github.com/Anuj-m02/Leetcode_Solutions/tree/master/0956-tallest-billboard) |
+| [1049-last-stone-weight-ii](https://github.com/Anuj-m02/Leetcode_Solutions/tree/master/1049-last-stone-weight-ii) |
 | [3082-find-the-sum-of-the-power-of-all-subsequences](https://github.com/Anuj-m02/Leetcode_Solutions/tree/master/3082-find-the-sum-of-the-power-of-all-subsequences) |
 ## Minimax
 |  |
